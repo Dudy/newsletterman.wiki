@@ -5,4 +5,7 @@ Without any priority or order some thoughts about the app, features or hints to 
 * background job: read newsletters from email account, map to internal data structure (now called "item") and store it
 * initial frontend functionality
   * display newest item at top of page
-  * frontend functionality: load next oldest item and display below
+  * load next oldest item and display below
+  * repeat until page is filled plus five more items
+* frontend functionality
+  * when user scrolls down and less than five items are preloaded, preload another five
