@@ -2,7 +2,7 @@ Without any priority or order some thoughts about the app, features or hints to 
 
 * Login stage 1: default Google app engine uwser handling
 * Login stage 2: include Firebase for managing users (replacing login stage 1)
-* background job: read newsletters from email account, map to internal data structure (now called "item") and store it
+* background job: read newsletters from service, map to internal data structure (now called "item") and store it (find a better explanation [here](https://github.com/Dudy/newsletterman/wiki/Email-newsletter-management))
 * initial frontend functionality
   * display newest item at top of page
   * load next oldest item and display below
