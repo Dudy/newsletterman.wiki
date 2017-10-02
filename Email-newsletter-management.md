@@ -4,4 +4,4 @@ When one user registers for a given newsletter of some service for the first tim
 
 When a second user later on registers for the same newsletter, he will be able to browse all newsletters of that service back till the point in time where the first user registered for it.
 
-To simplify things at first, I will create newsletter subscriptions by hand for now. Therefore users will only be able to provide a URL that must point to the registration page for the newsletter ([example for kurzweilai.net)[http://www.kurzweilai.net/create-account]).
+To simplify things at first, I will create newsletter subscriptions by hand for now. Therefore users will only be able to provide a URL that must point to the registration page for the newsletter like this [example for kurzweilai.net](http://www.kurzweilai.net/create-account).
